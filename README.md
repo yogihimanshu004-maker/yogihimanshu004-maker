@@ -4,7 +4,7 @@
 
 🎓 Engineering Undergraduate at IIT Delhi
 
-💻 Interested in **Data Science, AI/ML, Deep Learning, and DSA**.
+💻 Interested in **Data Science, AI/ML, Deep Learning and DSA**.
 
 🔭 Currently building projects in **Machine Learning and Agentic AI**.
 
