@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**yogihimanshu004-maker/yogihimanshu004-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Himanshu Yogi 👋
 
-Here are some ideas to get you started:
+🎓 Engineering Undergraduate at IIT Delhi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in **Data Science, AI/ML, Deep Learning, and DSA**.
+
+🔭 Currently building projects in **Machine Learning and Agentic AI**.
+
+🌱 Continuously learning and exploring new technologies in AI/ML.
+
+👯 Open to collaborating on **AI/ML, Data Science, and Open-Source projects**.
+
+💬 Ask me about **Machine Learning, Deep Learning, Python, DSA, and Generative AI**.
+
+📫 **Let's connect:** [LinkedIn](YOUR_LINKEDIN_URL)
+
+⚡ Fun fact: I enjoy playing volleyball and solving challenging problems.
