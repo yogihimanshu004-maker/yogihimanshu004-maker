@@ -14,6 +14,6 @@
 
 💬 Ask me about **Machine Learning, Deep Learning, Python, DSA, and Generative AI**.
 
-📫 **Let's connect:** [LinkedIn](YOUR_LINKEDIN_URL)
+📫 **Let's connect:** [LinkedIn](www.linkedin.com/in/himanshu-himanshu-b59251366)
 
 ⚡ Fun fact: I enjoy playing volleyball and solving challenging problems.
